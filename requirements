@@ -1,0 +1,7 @@
+customtkinter
+openpyxl
+pandas
+pyodbc
+mysql.connector
+duckdb
+snowflake-connector-python
