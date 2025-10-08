@@ -7,6 +7,7 @@ Built with:
 - `customtkinter` (modern GUI)
 - `pandas`
 - `pyodbc` and `mysql-connector-python`
+<img width="1123" height="895" alt="DataFuseSQLtoEXCEL" src="https://github.com/user-attachments/assets/39b7f341-e761-4ac9-9f9c-7692758391e9" />
 
 ---
 
